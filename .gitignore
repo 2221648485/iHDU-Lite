@@ -1,0 +1,24 @@
+# Local application data
+settings.bin
+settings.bin.tmp
+*.log
+WebView/
+CampusLink/
+
+# Local build outputs and SDK
+src/sdk/
+src/webview2.zip
+*.exe
+*.pdb
+*.dll
+bin/
+obj/
+
+# User and editor files
+.env
+.env.*
+.vs/
+*.user
+Thumbs.db
+Desktop.ini
+.DS_Store
